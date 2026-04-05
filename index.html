@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapCell Mobile Accessories</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0d6efd, #0056b3);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #111;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #0d6efd;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9') center/cover no-repeat;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .container {
+            padding: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #0d6efd;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: #f9f9f9;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form button {
+            background: #0d6efd;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #0044aa;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SnapCell Mobile Accessories</h1>
+    <p>Your One-Stop Shop for Mobile Cases & Accessories</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Affordable & Stylish Mobile Accessories</h1>
+</div>
+
+<div class="container">
+
+    <div id="home" class="section">
+        <h2>Welcome to SnapCell</h2>
+        <p>SnapCell Mobile Accessories is a small-scale retail business that offers high-quality mobile cases, chargers, earphones, cables, and screen protectors at affordable prices. Our mission is to provide stylish and durable mobile accessories with excellent customer service.</p>
+    </div>
+
+    <div id="about" class="section">
+        <h2>About Our Business</h2>
+        <p>SnapCell Mobile Accessories was established to meet the growing demand for mobile accessories. The business focuses on providing reliable products, proper stock management, and customer satisfaction. Located in Coimbatore, Tamil Nadu, SnapCell aims to deliver quality accessories at reasonable prices.</p>
+    </div>
+
+    <div id="products" class="section">
+        <h2>Our Products</h2>
+        <div class="products">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc">
+                <h3>Mobile Cases</h3>
+                <p>Stylish and protective cases</p>
+                <p class="price">₹199</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0">
+                <h3>Chargers</h3>
+                <p>Fast charging adapters</p>
+                <p class="price">₹299</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1518441902110-0f0d9c8c7d83">
+                <h3>Earphones</h3>
+                <p>High-quality sound</p>
+                <p class="price">₹249</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97">
+                <h3>Screen Protectors</h3>
+                <p>Strong tempered glass</p>
+                <p class="price">₹149</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
+                <h3>Charging Cables</h3>
+                <p>Durable USB cables</p>
+                <p class="price">₹129</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1606813909359-8e1d9a8f6d91">
+                <h3>Power Banks</h3>
+                <p>Portable battery packs</p>
+                <p class="price">₹799</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p><strong>Location:</strong> Coimbatore, Tamil Nadu</p>
+        <p><strong>Phone:</strong> 9876543210</p>
+        <p><strong>Email:</strong> snapcell@gmail.com</p>
+
+        <h3>Send Enquiry</h3>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 SnapCell Mobile Accessories | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
